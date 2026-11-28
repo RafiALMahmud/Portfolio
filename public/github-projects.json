@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "RafiALMahmud",
-  "syncedAt": "2026-11-28T08:02:07.644Z",
+  "syncedAt": "2026-11-28T20:18:36.963Z",
   "windowDays": 30,
   "repositories": [
     {
@@ -16,10 +16,20 @@
         "power-bi",
         "sql"
       ],
-      "codeFiles": 6,
-      "recentCommits": 11,
-      "activityScore": 7.776,
-      "lastCommitAt": "2026-11-27T22:13:44Z"
+      "codeFiles": 12,
+      "recentCommits": 15,
+      "activityScore": 11.381,
+      "lastCommitAt": "2026-11-28T19:44:37Z"
+    },
+    {
+      "name": "Driver-retention-and-churn-analysis",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "codeFiles": 4,
+      "recentCommits": 1,
+      "activityScore": 0.994,
+      "lastCommitAt": "2026-11-28T18:50:53Z"
     },
     {
       "name": "Ayna",
@@ -35,7 +45,7 @@
       ],
       "codeFiles": 97,
       "recentCommits": 8,
-      "activityScore": 0.722,
+      "activityScore": 0.686,
       "lastCommitAt": "2026-11-06T11:20:21Z"
     },
     {
@@ -52,7 +62,7 @@
       ],
       "codeFiles": 276,
       "recentCommits": 7,
-      "activityScore": 0.536,
+      "activityScore": 0.509,
       "lastCommitAt": "2026-11-02T10:07:03Z"
     },
     {
