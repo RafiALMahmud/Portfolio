@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "RafiALMahmud",
-  "syncedAt": "2026-11-30T08:41:47.364Z",
+  "syncedAt": "2026-12-01T02:34:27.348Z",
   "windowDays": 30,
   "repositories": [
     {
@@ -18,7 +18,7 @@
       ],
       "codeFiles": 12,
       "recentCommits": 15,
-      "activityScore": 9.795,
+      "activityScore": 9.098,
       "lastCommitAt": "2026-11-28T19:44:37Z"
     },
     {
@@ -28,7 +28,7 @@
       "topics": [],
       "codeFiles": 4,
       "recentCommits": 1,
-      "activityScore": 0.855,
+      "activityScore": 0.795,
       "lastCommitAt": "2026-11-28T18:50:53Z"
     },
     {
@@ -45,7 +45,7 @@
       ],
       "codeFiles": 97,
       "recentCommits": 8,
-      "activityScore": 0.591,
+      "activityScore": 0.549,
       "lastCommitAt": "2026-11-06T11:20:21Z"
     },
     {
@@ -62,7 +62,7 @@
       ],
       "codeFiles": 276,
       "recentCommits": 7,
-      "activityScore": 0.438,
+      "activityScore": 0.407,
       "lastCommitAt": "2026-11-02T10:07:03Z"
     },
     {
