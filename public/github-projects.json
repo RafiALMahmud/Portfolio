@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "RafiALMahmud",
-  "syncedAt": "2026-12-02T03:02:16.400Z",
+  "syncedAt": "2026-12-03T07:48:13.316Z",
   "windowDays": 30,
   "repositories": [
     {
@@ -18,8 +18,25 @@
       ],
       "codeFiles": 12,
       "recentCommits": 15,
-      "activityScore": 8.225,
+      "activityScore": 7.304,
       "lastCommitAt": "2026-11-28T19:44:37Z"
+    },
+    {
+      "name": "Sportevo",
+      "description": "Bilingual Bangladesh turf and sports-complex booking platform built with Laravel 12, React 19, and MySQL.",
+      "language": "PHP",
+      "topics": [
+        "bangladesh",
+        "laravel",
+        "mysql",
+        "react",
+        "sportevo",
+        "sports-booking"
+      ],
+      "codeFiles": 293,
+      "recentCommits": 3,
+      "activityScore": 2.855,
+      "lastCommitAt": "2026-12-02T20:05:31Z"
     },
     {
       "name": "Driver-retention-and-churn-analysis",
@@ -28,7 +45,7 @@
       "topics": [],
       "codeFiles": 4,
       "recentCommits": 1,
-      "activityScore": 0.718,
+      "activityScore": 0.638,
       "lastCommitAt": "2026-11-28T18:50:53Z"
     },
     {
@@ -44,26 +61,9 @@
         "virtual-try-on"
       ],
       "codeFiles": 97,
-      "recentCommits": 6,
-      "activityScore": 0.395,
+      "recentCommits": 3,
+      "activityScore": 0.206,
       "lastCommitAt": "2026-11-06T11:20:21Z"
-    },
-    {
-      "name": "Sportevo",
-      "description": "Bilingual Bangladesh turf and sports-complex booking platform built with Laravel 12, React 19, and MySQL.",
-      "language": "PHP",
-      "topics": [
-        "bangladesh",
-        "laravel",
-        "mysql",
-        "react",
-        "sportevo",
-        "sports-booking"
-      ],
-      "codeFiles": 276,
-      "recentCommits": 7,
-      "activityScore": 0.368,
-      "lastCommitAt": "2026-11-02T10:07:03Z"
     },
     {
       "name": "Mangostudent",
