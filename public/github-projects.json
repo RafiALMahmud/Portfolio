@@ -1,26 +1,9 @@
 {
   "version": 1,
   "owner": "RafiALMahmud",
-  "syncedAt": "2026-12-27T13:37:12.130Z",
+  "syncedAt": "2026-12-27T22:27:33.086Z",
   "windowDays": 30,
   "repositories": [
-    {
-      "name": "nyc-ride-demand-analytics",
-      "description": "NYC high-volume FHV ride demand analysis: PostgreSQL, window-function SQL and a Power BI dashboard with ops recommendations",
-      "language": "Python",
-      "topics": [
-        "dashboard",
-        "data-analysis",
-        "nyc-tlc",
-        "postgresql",
-        "power-bi",
-        "sql"
-      ],
-      "codeFiles": 12,
-      "recentCommits": 9,
-      "activityScore": 0.497,
-      "lastCommitAt": "2026-11-28T19:44:37Z"
-    },
     {
       "name": "Sportevo",
       "description": "Bilingual Bangladesh turf and sports-complex booking platform built with Laravel 12, React 19, and MySQL.",
@@ -35,8 +18,25 @@
       ],
       "codeFiles": 293,
       "recentCommits": 3,
-      "activityScore": 0.259,
+      "activityScore": 0.25,
       "lastCommitAt": "2026-12-02T20:05:31Z"
+    },
+    {
+      "name": "nyc-ride-demand-analytics",
+      "description": "NYC high-volume FHV ride demand analysis: PostgreSQL, window-function SQL and a Power BI dashboard with ops recommendations",
+      "language": "Python",
+      "topics": [
+        "dashboard",
+        "data-analysis",
+        "nyc-tlc",
+        "postgresql",
+        "power-bi",
+        "sql"
+      ],
+      "codeFiles": 12,
+      "recentCommits": 4,
+      "activityScore": 0.224,
+      "lastCommitAt": "2026-11-28T19:44:37Z"
     },
     {
       "name": "Driver-retention-and-churn-analysis",
@@ -45,7 +45,7 @@
       "topics": [],
       "codeFiles": 4,
       "recentCommits": 1,
-      "activityScore": 0.058,
+      "activityScore": 0.056,
       "lastCommitAt": "2026-11-28T18:50:53Z"
     },
     {
