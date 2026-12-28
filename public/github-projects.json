@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "RafiALMahmud",
-  "syncedAt": "2026-12-28T06:55:58.189Z",
+  "syncedAt": "2026-12-28T22:42:06.184Z",
   "windowDays": 30,
   "repositories": [
     {
@@ -18,35 +18,8 @@
       ],
       "codeFiles": 293,
       "recentCommits": 3,
-      "activityScore": 0.241,
+      "activityScore": 0.226,
       "lastCommitAt": "2026-12-02T20:05:31Z"
-    },
-    {
-      "name": "nyc-ride-demand-analytics",
-      "description": "NYC high-volume FHV ride demand analysis: PostgreSQL, window-function SQL and a Power BI dashboard with ops recommendations",
-      "language": "Python",
-      "topics": [
-        "dashboard",
-        "data-analysis",
-        "nyc-tlc",
-        "postgresql",
-        "power-bi",
-        "sql"
-      ],
-      "codeFiles": 12,
-      "recentCommits": 4,
-      "activityScore": 0.216,
-      "lastCommitAt": "2026-11-28T19:44:37Z"
-    },
-    {
-      "name": "Driver-retention-and-churn-analysis",
-      "description": "",
-      "language": "Python",
-      "topics": [],
-      "codeFiles": 4,
-      "recentCommits": 1,
-      "activityScore": 0.054,
-      "lastCommitAt": "2026-11-28T18:50:53Z"
     },
     {
       "name": "Mangostudent",
@@ -186,6 +159,23 @@
       "lastCommitAt": "2026-10-17T08:10:57Z"
     },
     {
+      "name": "nyc-ride-demand-analytics",
+      "description": "NYC high-volume FHV ride demand analysis: PostgreSQL, window-function SQL and a Power BI dashboard with ops recommendations",
+      "language": "Python",
+      "topics": [
+        "dashboard",
+        "data-analysis",
+        "nyc-tlc",
+        "postgresql",
+        "power-bi",
+        "sql"
+      ],
+      "codeFiles": 12,
+      "recentCommits": 0,
+      "activityScore": 0,
+      "lastCommitAt": "2026-11-28T19:44:37Z"
+    },
+    {
       "name": "Cse330",
       "description": "Lab",
       "language": "Python",
@@ -224,6 +214,16 @@
       "recentCommits": 0,
       "activityScore": 0,
       "lastCommitAt": "2025-02-21T15:37:39Z"
+    },
+    {
+      "name": "Driver-retention-and-churn-analysis",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "codeFiles": 4,
+      "recentCommits": 0,
+      "activityScore": 0,
+      "lastCommitAt": "2026-11-28T18:50:53Z"
     },
     {
       "name": "423-Assignments",
