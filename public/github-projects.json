@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "RafiALMahmud",
-  "syncedAt": "2026-12-31T19:58:30.646Z",
+  "syncedAt": "2027-01-01T07:14:02.099Z",
   "windowDays": 30,
   "repositories": [
     {
@@ -18,7 +18,7 @@
       ],
       "codeFiles": 293,
       "recentCommits": 3,
-      "activityScore": 0.17,
+      "activityScore": 0.162,
       "lastCommitAt": "2026-12-02T20:05:31Z"
     },
     {
