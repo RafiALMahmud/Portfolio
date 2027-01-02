@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "RafiALMahmud",
-  "syncedAt": "2027-01-01T20:02:00.913Z",
+  "syncedAt": "2027-01-02T06:44:55.168Z",
   "windowDays": 30,
   "repositories": [
     {
@@ -17,8 +17,8 @@
         "sports-booking"
       ],
       "codeFiles": 293,
-      "recentCommits": 1,
-      "activityScore": 0.051,
+      "recentCommits": 0,
+      "activityScore": 0,
       "lastCommitAt": "2026-12-02T20:05:31Z"
     },
     {
